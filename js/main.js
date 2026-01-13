@@ -118,3 +118,17 @@ window.addEventListener("scroll", function (event) {
     flashEls.forEach((e) => e.classList.remove("animate-flash"));
   }
 });
+
+// 모바일용 메뉴
+
+const hamburgerBtn = document.querySelector(".btn-hamburger");
+const navEl = document.querySelector("header nav");
+
+hamburgerBtn.addEventListener("click", function () {
+  /* if (navEl.classList.contains("active")) {
+    navEl.classList.remove("active");
+  } else {
+    navEl.classList.add("active");
+  } */
+  navEl.classList.toggle("active");
+});
